@@ -1,0 +1,32 @@
+# Virtual environment
+audio-assistant/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Audio artifacts
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+
+# MLX / HuggingFace cache (if stored locally)
+.cache/
